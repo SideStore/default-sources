@@ -79,6 +79,10 @@
     {
       "identifier": "com.deliacheminot.mona",
       "sourceURL": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json"
+    },
+    {
+      "identifier": "com.duke486.pixap.source",
+      "sourceURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json"
     }
   ],
   "sources": [
@@ -156,6 +160,10 @@
     {
       "identifier": "com.deliacheminot.mona",
       "sourceURL": "https://raw.githubusercontent.com/delia-cheminot/mona-hrt/refs/heads/main/ios_source.json"
+    },
+    {
+      "identifier": "com.duke486.pixap.source",
+      "sourceURL": "https://raw.githubusercontent.com/Duke486/PixAP/refs/heads/sidestore/sidestore.json"
     }
   ]
 }
